@@ -93,7 +93,7 @@ h2{font-size:clamp(24px,6.6vw,34px);margin:10px 0 0;font-weight:700;letter-spaci
 .card-work{background:linear-gradient(170deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:14px}
 .phone{position:relative;border-radius:32px;padding:9px;background:linear-gradient(160deg,#1c2534,#0a0e16);border:1px solid rgba(255,255,255,.11);box-shadow:0 26px 60px -26px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.08)}
 .phone::after{content:"";position:absolute;top:13px;left:50%;transform:translateX(-50%);width:66px;height:7px;border-radius:99px;background:#05070c;border:1px solid rgba(255,255,255,.07);z-index:2}
-.phone img{display:block;width:100%;aspect-ratio:9/19.2;object-fit:cover;object-position:top center;border-radius:24px;background:#0b1018}
+.phone img{display:block;width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;object-position:top center;border-radius:24px;background:#0b1018}
 .card-work .body{padding:2px 4px 4px}
 .card-work h3{margin:0;font-size:18.5px;font-weight:600}
 .card-work p{margin:6px 0 0;color:#a3b0c0;font-size:14px;font-weight:300}
@@ -274,6 +274,7 @@ footer{margin-top:44px;border-top:1px solid rgba(255,255,255,.07);padding:24px 0
     entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
   }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
   els.forEach(function(e,i){ e.style.transitionDelay = Math.min(i%4,3)*60 + 'ms'; io.observe(e); });
+  setTimeout(function(){ els.forEach(function(e){ e.classList.add('in'); }); }, 1400);
 })();
 </script>
 </body>
